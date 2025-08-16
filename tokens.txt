@@ -1,0 +1,11 @@
+ADMIN
+
+{
+    "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1NTM4MDEwOSwiZXhwIjoxNzU1MzgxMDA5fQ._QLe-QYIUqMvVcr-IHwETSD0c2-dyd_sKRnWcKcb9tvrPulNqCLJ6jywunuSqXXT"
+}
+
+user 1
+
+{
+    "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJ1c2VyMSIsInJvbGUiOiJVU0VSIiwiaWF0IjoxNzU1MzgwMjAzLCJleHAiOjE3NTUzODExMDN9.9o9KizFPfbj9sbAdixVsazDIhUQQgCY7CPxb4votu5_kNBgNiS9az4rTCcVqSsiS"
+}
